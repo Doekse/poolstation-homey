@@ -1,0 +1,21 @@
+{
+  "errors": {
+    "missing_credentials": "이메일 주소와 비밀번호를 입력하세요.",
+    "login_failed": "Poolstation에서 로그인을 거부했습니다. 이메일 주소와 비밀번호를 확인하세요.",
+    "cannot_connect": "Poolstation에 연결할 수 없습니다. 나중에 다시 시도하세요.",
+    "missing_code": "인증 코드를 입력하세요.",
+    "invalid_code": "인증 코드가 승인되지 않았습니다. 다시 시도하세요.",
+    "session_expired": "로그인 세션이 만료되었습니다. 처음부터 다시 시작하세요.",
+    "repair_required": "복구에서 다시 로그인하여 Poolstation에 다시 연결하세요.",
+    "accessory_missing": "수영장에서 더 이상 이 액세서리를 보고하지 않습니다.",
+    "set_failed": "Poolstation에서 변경을 받아들이지 않았습니다. 다시 시도하세요.",
+    "not_ready": "수영장이 아직 로드되지 않았습니다. 1분 후에 다시 시도하세요."
+  },
+  "notifications": {
+    "repair_required": "**Poolstation**에 다시 로그인해야 합니다. Poolstation 기기를 열고 복구를 선택하세요."
+  },
+  "settings": {
+    "yes": "예",
+    "no": "아니요"
+  }
+}

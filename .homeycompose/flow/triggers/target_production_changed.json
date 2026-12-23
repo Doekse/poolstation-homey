@@ -1,0 +1,47 @@
+{
+  "id": "target_production_changed",
+  "title": {
+    "en": "The target production changed",
+    "ar": "تغيّر الإنتاج المستهدف",
+    "da": "Målproduktionen ændrede sig",
+    "de": "Die Soll-Produktion hat sich geändert",
+    "es": "La producción objetivo cambió",
+    "fr": "La production cible a changé",
+    "it": "La produzione obiettivo è cambiata",
+    "ko": "목표 생산량이 변경되면",
+    "nl": "De doelproductie is veranderd",
+    "no": "Målproduksjonen endret seg",
+    "pl": "Zmieniła się docelowa produkcja",
+    "ru": "Целевая производительность изменилась",
+    "sv": "Målproduktionen ändrades"
+  },
+  "tokens": [
+    {
+      "name": "target_production",
+      "title": {
+        "en": "Target Production",
+        "ar": "الإنتاج المستهدف",
+        "da": "Målproduktion",
+        "de": "Soll-Produktion",
+        "es": "Producción objetivo",
+        "fr": "Production cible",
+        "it": "Produzione obiettivo",
+        "ko": "목표 생산량",
+        "nl": "Doelproductie",
+        "no": "Målproduksjon",
+        "pl": "Docelowa produkcja",
+        "ru": "Целевая производительность",
+        "sv": "Målproduktion"
+      },
+      "type": "number",
+      "example": 50
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=target_production"
+    }
+  ]
+}

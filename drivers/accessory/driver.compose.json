@@ -1,0 +1,29 @@
+{
+  "name": {
+    "en": "Accessory",
+    "ar": "ملحق",
+    "da": "Tilbehør",
+    "de": "Zubehör",
+    "es": "Accesorio",
+    "fr": "Accessoire",
+    "it": "Accessorio",
+    "ko": "액세서리",
+    "nl": "Accessoire",
+    "no": "Tilbehør",
+    "pl": "Akcesorium",
+    "ru": "Аксессуар",
+    "sv": "Tillbehör"
+  },
+  "class": "socket",
+  "capabilities": [
+    "onoff"
+  ],
+  "images": {
+    "small": "/drivers/accessory/assets/images/small.png",
+    "large": "/drivers/accessory/assets/images/large.png",
+    "xlarge": "/drivers/accessory/assets/images/xlarge.png"
+  },
+  "$extends": [
+    "poolstation-account"
+  ]
+}

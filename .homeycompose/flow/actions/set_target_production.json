@@ -1,0 +1,50 @@
+{
+  "id": "set_target_production",
+  "title": {
+    "en": "Set the target production to",
+    "ar": "اضبط الإنتاج المستهدف على",
+    "da": "Indstil målproduktion til",
+    "de": "Soll-Produktion einstellen auf",
+    "es": "Establecer producción objetivo en",
+    "fr": "Régler la production cible sur",
+    "it": "Imposta la produzione obiettivo a",
+    "ko": "목표 생산량 설정",
+    "nl": "Zet de doelproductie op",
+    "no": "Sett målproduksjon til",
+    "pl": "Ustaw docelową produkcję na",
+    "ru": "Установить целевую производительность на",
+    "sv": "Ställ in målproduktion till"
+  },
+  "titleFormatted": {
+    "en": "Set the target production to [[target_production]]",
+    "ar": "اضبط الإنتاج المستهدف على [[target_production]]",
+    "da": "Indstil målproduktion til [[target_production]]",
+    "de": "Soll-Produktion einstellen auf [[target_production]]",
+    "es": "Establecer producción objetivo en [[target_production]]",
+    "fr": "Régler la production cible sur [[target_production]]",
+    "it": "Imposta la produzione obiettivo a [[target_production]]",
+    "ko": "목표 생산량 설정: [[target_production]]",
+    "nl": "Zet de doelproductie op [[target_production]]",
+    "no": "Sett målproduksjon til [[target_production]]",
+    "pl": "Ustaw docelową produkcję na [[target_production]]",
+    "ru": "Установить целевую производительность на [[target_production]]",
+    "sv": "Ställ in målproduktion till [[target_production]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=target_production"
+    },
+    {
+      "name": "target_production",
+      "type": "range",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "value": 50,
+      "label": "%",
+      "labelDecimals": 0
+    }
+  ]
+}

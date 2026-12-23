@@ -1,0 +1,53 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Digital Input",
+    "ar": "مدخل رقمي",
+    "da": "Digital indgang",
+    "de": "Digitaler Eingang",
+    "es": "Entrada digital",
+    "fr": "Entrée numérique",
+    "it": "Ingresso digitale",
+    "ko": "디지털 입력",
+    "nl": "Digitale ingang",
+    "no": "Digital inngang",
+    "pl": "Wejście cyfrowe",
+    "ru": "Цифровой вход",
+    "sv": "Digital ingång"
+  },
+  "titleTrue": {
+    "en": "Active",
+    "ar": "نشط",
+    "da": "Aktiv",
+    "de": "Aktiv",
+    "es": "Activa",
+    "fr": "Active",
+    "it": "Attivo",
+    "ko": "활성",
+    "nl": "Actief",
+    "no": "Aktiv",
+    "pl": "Aktywne",
+    "ru": "Активен",
+    "sv": "Aktiv"
+  },
+  "titleFalse": {
+    "en": "Inactive",
+    "ar": "غير نشط",
+    "da": "Inaktiv",
+    "de": "Inaktiv",
+    "es": "Inactiva",
+    "fr": "Inactive",
+    "it": "Inattivo",
+    "ko": "비활성",
+    "nl": "Inactief",
+    "no": "Inaktiv",
+    "pl": "Nieaktywne",
+    "ru": "Неактивен",
+    "sv": "Inaktiv"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/digital_input.1.svg",
+  "insights": true
+}

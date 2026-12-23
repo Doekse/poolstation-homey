@@ -1,0 +1,49 @@
+{
+  "id": "set_target_ph",
+  "title": {
+    "en": "Set the target pH to",
+    "ar": "اضبط درجة الحموضة المستهدفة على",
+    "da": "Indstil mål-pH til",
+    "de": "Soll-pH einstellen auf",
+    "es": "Establecer pH objetivo en",
+    "fr": "Régler le pH cible sur",
+    "it": "Imposta il pH obiettivo a",
+    "ko": "목표 pH 설정",
+    "nl": "Zet de doel-pH op",
+    "no": "Sett mål-pH til",
+    "pl": "Ustaw docelowe pH na",
+    "ru": "Установить целевой pH на",
+    "sv": "Ställ in mål-pH till"
+  },
+  "titleFormatted": {
+    "en": "Set the target pH to [[target_ph]]",
+    "ar": "اضبط درجة الحموضة المستهدفة على [[target_ph]]",
+    "da": "Indstil mål-pH til [[target_ph]]",
+    "de": "Soll-pH einstellen auf [[target_ph]]",
+    "es": "Establecer pH objetivo en [[target_ph]]",
+    "fr": "Régler le pH cible sur [[target_ph]]",
+    "it": "Imposta il pH obiettivo a [[target_ph]]",
+    "ko": "목표 pH 설정: [[target_ph]]",
+    "nl": "Zet de doel-pH op [[target_ph]]",
+    "no": "Sett mål-pH til [[target_ph]]",
+    "pl": "Ustaw docelowe pH na [[target_ph]]",
+    "ru": "Установить целевой pH на [[target_ph]]",
+    "sv": "Ställ in mål-pH till [[target_ph]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=target_ph"
+    },
+    {
+      "name": "target_ph",
+      "type": "range",
+      "min": 6.0,
+      "max": 8.0,
+      "step": 0.01,
+      "value": 7.2,
+      "labelDecimals": 2
+    }
+  ]
+}

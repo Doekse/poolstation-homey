@@ -1,0 +1,51 @@
+{
+  "id": "net.poolstation",
+  "version": "0.1.0",
+  "compatibility": ">=13.0.0",
+  "sdk": 3,
+  "brandColor": "#65c9e9",
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "runtime": "python",
+  "pythonVersion": "3.14",
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Poolstation"
+  },
+  "description": {
+    "en": "Monitor and control your pool with Poolstation.",
+    "ar": "راقب مسبحك وتحكّم فيه باستخدام Poolstation.",
+    "da": "Overvåg og styr din pool med Poolstation.",
+    "de": "Überwache und steuere deinen Pool mit Poolstation.",
+    "es": "Supervisa y controla tu piscina con Poolstation.",
+    "fr": "Surveillez et contrôlez votre piscine avec Poolstation.",
+    "it": "Monitora e controlla la tua piscina con Poolstation.",
+    "ko": "Poolstation으로 수영장을 모니터링하고 제어하세요.",
+    "nl": "Bewaak en bedien je zwembad met Poolstation.",
+    "no": "Overvåk og styr bassenget ditt med Poolstation.",
+    "pl": "Monitoruj i steruj basenem za pomocą Poolstation.",
+    "ru": "Контролируйте бассейн и управляйте им с помощью Poolstation.",
+    "sv": "Övervaka och styr din pool med Poolstation."
+  },
+  "category": [
+    "appliances"
+  ],
+  "permissions": [],
+  "author": {
+    "name": "Abe Haverkamp",
+    "email": "abe.haverkamp@gmail.com"
+  },
+  "source": "https://github.com/Doekse/poolstation-homey",
+  "bugs": {
+    "url": "https://github.com/Doekse/poolstation-homey/issues"
+  },
+  "pythonPackages": [
+    "pypoolstation==0.8.0",
+    "aiohttp>=3.8.4"
+  ]
+}

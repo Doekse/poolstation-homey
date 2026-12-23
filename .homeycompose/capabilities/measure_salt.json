@@ -1,0 +1,27 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Salt Level",
+    "ar": "مستوى الملح",
+    "da": "Saltniveau",
+    "de": "Salzgehalt",
+    "es": "Nivel de sal",
+    "fr": "Taux de sel",
+    "it": "Livello di sale",
+    "ko": "염분 농도",
+    "nl": "Zoutgehalte",
+    "no": "Saltnivå",
+    "pl": "Poziom soli",
+    "ru": "Уровень соли",
+    "sv": "Salthalt"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/measure_salt.svg",
+  "insights": true,
+  "decimals": 1,
+  "units": {
+    "en": "g/L"
+  }
+}

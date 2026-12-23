@@ -1,0 +1,208 @@
+{
+  "platforms": [
+    "local"
+  ],
+  "connectivity": [
+    "cloud"
+  ],
+  "pair": [
+    {
+      "id": "loading",
+      "template": "loading"
+    },
+    {
+      "id": "login",
+      "template": "login_credentials",
+      "options": {
+        "logo": "logo.png",
+        "title": {
+          "en": "Log in with your Poolstation account",
+          "ar": "سجّل الدخول بحساب Poolstation الخاص بك",
+          "da": "Log ind med din Poolstation-konto",
+          "de": "Melde dich mit deinem Poolstation-Konto an",
+          "es": "Inicia sesión con tu cuenta de Poolstation",
+          "fr": "Connectez-vous avec votre compte Poolstation",
+          "it": "Accedi con il tuo account Poolstation",
+          "ko": "Poolstation 계정으로 로그인",
+          "nl": "Log in met je Poolstation-account",
+          "no": "Logg inn med Poolstation-kontoen din",
+          "pl": "Zaloguj się na konto Poolstation",
+          "ru": "Войдите в свою учётную запись Poolstation",
+          "sv": "Logga in med ditt Poolstation-konto"
+        },
+        "usernameLabel": {
+          "en": "E-mail address",
+          "ar": "البريد الإلكتروني",
+          "da": "E-mailadresse",
+          "de": "E-Mail-Adresse",
+          "es": "Correo electrónico",
+          "fr": "Adresse e-mail",
+          "it": "Indirizzo e-mail",
+          "ko": "이메일 주소",
+          "nl": "E-mailadres",
+          "no": "E-postadresse",
+          "pl": "Adres e-mail",
+          "ru": "Адрес эл. почты",
+          "sv": "E-postadress"
+        },
+        "usernamePlaceholder": {
+          "en": "john@doe.com",
+          "ar": "john@doe.com",
+          "da": "john@doe.com",
+          "de": "john@doe.com",
+          "es": "john@doe.com",
+          "fr": "john@doe.com",
+          "it": "john@doe.com",
+          "ko": "john@doe.com",
+          "nl": "john@doe.com",
+          "no": "john@doe.com",
+          "pl": "john@doe.com",
+          "ru": "john@doe.com",
+          "sv": "john@doe.com"
+        }
+      }
+    },
+    {
+      "id": "two_factor",
+      "template": "pincode",
+      "options": {
+        "type": "number",
+        "length": 6,
+        "title": {
+          "ar": "رمز التحقق",
+          "da": "Bekræftelseskode",
+          "de": "Bestätigungscode",
+          "en": "Verification code",
+          "es": "Código de verificación",
+          "fr": "Code de vérification",
+          "it": "Codice di verifica",
+          "ko": "인증 코드",
+          "nl": "Verificatiecode",
+          "no": "Bekreftelseskode",
+          "pl": "Kod weryfikacyjny",
+          "ru": "Код подтверждения",
+          "sv": "Verifieringskod"
+        },
+        "hint": {
+          "ar": "يطلب Poolstation رمز تحقق. أدخل الرمز الذي تلقيته.",
+          "da": "Poolstation beder om en bekræftelseskode. Indtast den kode, du har modtaget.",
+          "de": "Poolstation verlangt einen Bestätigungscode. Gib den Code ein, den du erhalten hast.",
+          "en": "Poolstation asks for a verification code. Enter the code you received.",
+          "es": "Poolstation solicita un código de verificación. Introduce el código que has recibido.",
+          "fr": "Poolstation demande un code de vérification. Saisissez le code reçu.",
+          "it": "Poolstation richiede un codice di verifica. Inserisci il codice ricevuto.",
+          "ko": "Poolstation에서 인증 코드를 요청합니다. 받은 코드를 입력하세요.",
+          "nl": "Poolstation vraagt om een verificatiecode. Voer de code in die je hebt ontvangen.",
+          "no": "Poolstation ber om en bekreftelseskode. Skriv inn koden du mottok.",
+          "pl": "Poolstation prosi o kod weryfikacyjny. Wpisz otrzymany kod.",
+          "ru": "Poolstation запрашивает код подтверждения. Введите полученный код.",
+          "sv": "Poolstation begär en verifieringskod. Ange koden du fick."
+        }
+      }
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "repair": [
+    {
+      "id": "login",
+      "template": "login_credentials",
+      "options": {
+        "logo": "logo.png",
+        "title": {
+          "en": "Log in with your Poolstation account",
+          "ar": "سجّل الدخول بحساب Poolstation الخاص بك",
+          "da": "Log ind med din Poolstation-konto",
+          "de": "Melde dich mit deinem Poolstation-Konto an",
+          "es": "Inicia sesión con tu cuenta de Poolstation",
+          "fr": "Connectez-vous avec votre compte Poolstation",
+          "it": "Accedi con il tuo account Poolstation",
+          "ko": "Poolstation 계정으로 로그인",
+          "nl": "Log in met je Poolstation-account",
+          "no": "Logg inn med Poolstation-kontoen din",
+          "pl": "Zaloguj się na konto Poolstation",
+          "ru": "Войдите в свою учётную запись Poolstation",
+          "sv": "Logga in med ditt Poolstation-konto"
+        },
+        "usernameLabel": {
+          "en": "E-mail address",
+          "ar": "البريد الإلكتروني",
+          "da": "E-mailadresse",
+          "de": "E-Mail-Adresse",
+          "es": "Correo electrónico",
+          "fr": "Adresse e-mail",
+          "it": "Indirizzo e-mail",
+          "ko": "이메일 주소",
+          "nl": "E-mailadres",
+          "no": "E-postadresse",
+          "pl": "Adres e-mail",
+          "ru": "Адрес эл. почты",
+          "sv": "E-postadress"
+        },
+        "usernamePlaceholder": {
+          "en": "john@doe.com",
+          "ar": "john@doe.com",
+          "da": "john@doe.com",
+          "de": "john@doe.com",
+          "es": "john@doe.com",
+          "fr": "john@doe.com",
+          "it": "john@doe.com",
+          "ko": "john@doe.com",
+          "nl": "john@doe.com",
+          "no": "john@doe.com",
+          "pl": "john@doe.com",
+          "ru": "john@doe.com",
+          "sv": "john@doe.com"
+        }
+      }
+    },
+    {
+      "id": "two_factor",
+      "template": "pincode",
+      "options": {
+        "type": "number",
+        "length": 6,
+        "title": {
+          "ar": "رمز التحقق",
+          "da": "Bekræftelseskode",
+          "de": "Bestätigungscode",
+          "en": "Verification code",
+          "es": "Código de verificación",
+          "fr": "Code de vérification",
+          "it": "Codice di verifica",
+          "ko": "인증 코드",
+          "nl": "Verificatiecode",
+          "no": "Bekreftelseskode",
+          "pl": "Kod weryfikacyjny",
+          "ru": "Код подтверждения",
+          "sv": "Verifieringskod"
+        },
+        "hint": {
+          "ar": "يطلب Poolstation رمز تحقق. أدخل الرمز الذي تلقيته.",
+          "da": "Poolstation beder om en bekræftelseskode. Indtast den kode, du har modtaget.",
+          "de": "Poolstation verlangt einen Bestätigungscode. Gib den Code ein, den du erhalten hast.",
+          "en": "Poolstation asks for a verification code. Enter the code you received.",
+          "es": "Poolstation solicita un código de verificación. Introduce el código que has recibido.",
+          "fr": "Poolstation demande un code de vérification. Saisissez le code reçu.",
+          "it": "Poolstation richiede un codice di verifica. Inserisci il codice ricevuto.",
+          "ko": "Poolstation에서 인증 코드를 요청합니다. 받은 코드를 입력하세요.",
+          "nl": "Poolstation vraagt om een verificatiecode. Voer de code in die je hebt ontvangen.",
+          "no": "Poolstation ber om en bekreftelseskode. Skriv inn koden du mottok.",
+          "pl": "Poolstation prosi o kod weryfikacyjny. Wpisz otrzymany kod.",
+          "ru": "Poolstation запрашивает код подтверждения. Введите полученный код.",
+          "sv": "Poolstation begär en verifieringskod. Ange koden du fick."
+        }
+      }
+    }
+  ],
+  "icon": "{{driverAssetsPath}}/icon.svg"
+}

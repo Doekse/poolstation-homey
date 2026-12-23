@@ -1,0 +1,25 @@
+{
+  "id": "alarm_problem_waterflow_false",
+  "title": {
+    "en": "The problem with the water flow is solved",
+    "ar": "تم حل المشكلة في تدفق المياه",
+    "da": "Problemet med vandgennemstrømningen er løst",
+    "de": "Das Problem mit dem Wasserdurchfluss ist gelöst",
+    "es": "Se ha resuelto el problema con el caudal de agua",
+    "fr": "Le problème avec le débit d'eau est résolu",
+    "it": "Il problema con il flusso dell'acqua è risolto",
+    "ko": "물 흐름의 이상이 해소되면",
+    "nl": "Het probleem met de waterdoorstroming is opgelost",
+    "no": "Problemet med vanngjennomstrømningen er løst",
+    "pl": "Problem z przepływem wody został rozwiązany",
+    "ru": "Проблема с потоком воды решена",
+    "sv": "Problemet med vattenflödet är löst"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller"
+    }
+  ]
+}

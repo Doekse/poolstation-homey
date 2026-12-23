@@ -1,0 +1,25 @@
+{
+  "id": "uv_lamp_false",
+  "title": {
+    "en": "The UV lamp turned off",
+    "ar": "تم إيقاف مصباح الأشعة فوق البنفسجية",
+    "da": "UV-lampen slukkede",
+    "de": "Die UV-Lampe hat sich ausgeschaltet",
+    "es": "La lámpara UV se apagó",
+    "fr": "La lampe UV s'est éteinte",
+    "it": "La lampada UV si è spenta",
+    "ko": "UV 램프가 꺼지면",
+    "nl": "De UV-lamp is uitgegaan",
+    "no": "UV-lampen slo seg av",
+    "pl": "Lampa UV się wyłączyła",
+    "ru": "УФ-лампа выключилась",
+    "sv": "UV-lampan släcktes"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=uv_lamp"
+    }
+  ]
+}

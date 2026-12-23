@@ -1,0 +1,18 @@
+# Local/dev artifacts. Homey CLI packs from this file, not .gitignore.
+python-runner-dev.tar
+
+# Bytecode copied from a local run; not needed on Homey.
+__pycache__/
+*.py[cod]
+
+# macOS Finder metadata
+.DS_Store
+
+# Tests and tooling; not part of the app.
+tests/
+ruff.toml
+pytest.ini
+requirements-dev.txt
+
+# Developer scripts (Phase 0 API capture).
+scripts/

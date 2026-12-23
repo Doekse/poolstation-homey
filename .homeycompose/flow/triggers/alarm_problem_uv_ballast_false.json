@@ -1,0 +1,25 @@
+{
+  "id": "alarm_problem_uv_ballast_false",
+  "title": {
+    "en": "The problem with the UV ballast is solved",
+    "ar": "تم حل المشكلة في بالاست الأشعة فوق البنفسجية",
+    "da": "Problemet med UV-forkoblingen er løst",
+    "de": "Das Problem mit dem UV-Vorschaltgerät ist gelöst",
+    "es": "Se ha resuelto el problema con el balasto UV",
+    "fr": "Le problème avec le ballast UV est résolu",
+    "it": "Il problema con il reattore UV è risolto",
+    "ko": "UV 안정기의 이상이 해소되면",
+    "nl": "Het probleem met het UV-voorschakelapparaat is opgelost",
+    "no": "Problemet med UV-forkoblingen er løst",
+    "pl": "Problem z statecznikiem UV został rozwiązany",
+    "ru": "Проблема с балластом УФ-лампы решена",
+    "sv": "Problemet med UV-förkopplingsdonet är löst"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=uv_lamp"
+    }
+  ]
+}

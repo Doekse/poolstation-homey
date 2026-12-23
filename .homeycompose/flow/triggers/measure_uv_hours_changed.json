@@ -1,0 +1,47 @@
+{
+  "id": "measure_uv_hours_changed",
+  "title": {
+    "en": "The UV lamp hours changed",
+    "ar": "تغيّرت ساعات مصباح الأشعة فوق البنفسجية",
+    "da": "UV-lampens timer ændrede sig",
+    "de": "Die UV-Lampenstunden haben sich geändert",
+    "es": "Las horas de la lámpara UV cambiaron",
+    "fr": "Les heures de la lampe UV ont changé",
+    "it": "Le ore della lampada UV sono cambiate",
+    "ko": "UV 램프 시간이 변경되면",
+    "nl": "De lampuren van de UV-lamp zijn veranderd",
+    "no": "Timene for UV-lampen endret seg",
+    "pl": "Zmieniły się godziny lampy UV",
+    "ru": "Часы работы УФ-лампы изменились",
+    "sv": "UV-lampans timmar ändrades"
+  },
+  "tokens": [
+    {
+      "name": "measure_uv_hours",
+      "title": {
+        "en": "Lamp Hours (UV)",
+        "ar": "ساعات المصباح (الأشعة فوق البنفسجية)",
+        "da": "Lampetimer (UV)",
+        "de": "Lampenstunden (UV)",
+        "es": "Horas de la lámpara (UV)",
+        "fr": "Heures de la lampe (UV)",
+        "it": "Ore della lampada (UV)",
+        "ko": "램프 시간 (UV)",
+        "nl": "Lampuren (UV)",
+        "no": "Lampetimer (UV)",
+        "pl": "Godziny lampy (UV)",
+        "ru": "Часы работы лампы (УФ)",
+        "sv": "Lamptimmar (UV)"
+      },
+      "type": "number",
+      "example": 1200
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=measure_uv_hours"
+    }
+  ]
+}

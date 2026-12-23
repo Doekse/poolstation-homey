@@ -1,0 +1,26 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Target pH",
+    "ar": "درجة الحموضة المستهدفة",
+    "da": "Mål-pH",
+    "de": "Soll-pH",
+    "es": "pH objetivo",
+    "fr": "pH cible",
+    "it": "pH obiettivo",
+    "ko": "목표 pH",
+    "nl": "Doel-pH",
+    "no": "Mål-pH",
+    "pl": "Docelowe pH",
+    "ru": "Целевой pH",
+    "sv": "Mål-pH"
+  },
+  "getable": true,
+  "setable": true,
+  "uiComponent": "slider",
+  "insights": true,
+  "decimals": 2,
+  "min": 6.0,
+  "max": 8.0,
+  "step": 0.01
+}

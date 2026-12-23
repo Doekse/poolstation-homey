@@ -1,0 +1,50 @@
+{
+  "id": "set_target_orp",
+  "title": {
+    "en": "Set the target ORP to",
+    "ar": "اضبط جهد الأكسدة والاختزال المستهدف على",
+    "da": "Indstil mål-redox til",
+    "de": "Soll-Redox einstellen auf",
+    "es": "Establecer redox objetivo en",
+    "fr": "Régler le redox cible sur",
+    "it": "Imposta il redox obiettivo a",
+    "ko": "목표 ORP 설정",
+    "nl": "Zet de doel-redox op",
+    "no": "Sett mål-redoks til",
+    "pl": "Ustaw docelowy redoks na",
+    "ru": "Установить целевой ОВП на",
+    "sv": "Ställ in mål-redox till"
+  },
+  "titleFormatted": {
+    "en": "Set the target ORP to [[target_orp]]",
+    "ar": "اضبط جهد الأكسدة والاختزال المستهدف على [[target_orp]]",
+    "da": "Indstil mål-redox til [[target_orp]]",
+    "de": "Soll-Redox einstellen auf [[target_orp]]",
+    "es": "Establecer redox objetivo en [[target_orp]]",
+    "fr": "Régler le redox cible sur [[target_orp]]",
+    "it": "Imposta il redox obiettivo a [[target_orp]]",
+    "ko": "목표 ORP 설정: [[target_orp]]",
+    "nl": "Zet de doel-redox op [[target_orp]]",
+    "no": "Sett mål-redoks til [[target_orp]]",
+    "pl": "Ustaw docelowy redoks na [[target_orp]]",
+    "ru": "Установить целевой ОВП на [[target_orp]]",
+    "sv": "Ställ in mål-redox till [[target_orp]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=target_orp"
+    },
+    {
+      "name": "target_orp",
+      "type": "range",
+      "min": 600,
+      "max": 850,
+      "step": 1,
+      "value": 700,
+      "label": "mV",
+      "labelDecimals": 0
+    }
+  ]
+}

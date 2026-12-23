@@ -1,0 +1,47 @@
+{
+  "id": "measure_salt_changed",
+  "title": {
+    "en": "The salt level changed",
+    "ar": "تغيّر مستوى الملح",
+    "da": "Saltniveauet ændrede sig",
+    "de": "Der Salzgehalt hat sich geändert",
+    "es": "El nivel de sal cambió",
+    "fr": "Le taux de sel a changé",
+    "it": "Il livello di sale è cambiato",
+    "ko": "염분 농도가 변경되면",
+    "nl": "Het zoutgehalte is veranderd",
+    "no": "Saltnivået endret seg",
+    "pl": "Poziom soli się zmienił",
+    "ru": "Уровень соли изменился",
+    "sv": "Salthalten ändrades"
+  },
+  "tokens": [
+    {
+      "name": "measure_salt",
+      "title": {
+        "en": "Salt Level",
+        "ar": "مستوى الملح",
+        "da": "Saltniveau",
+        "de": "Salzgehalt",
+        "es": "Nivel de sal",
+        "fr": "Taux de sel",
+        "it": "Livello di sale",
+        "ko": "염분 농도",
+        "nl": "Zoutgehalte",
+        "no": "Saltnivå",
+        "pl": "Poziom soli",
+        "ru": "Уровень соли",
+        "sv": "Salthalt"
+      },
+      "type": "number",
+      "example": 4.5
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=measure_salt"
+    }
+  ]
+}

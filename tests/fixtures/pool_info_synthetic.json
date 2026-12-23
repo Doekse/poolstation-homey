@@ -1,0 +1,32 @@
+{
+  "_comment": "SYNTHETIC. Keys follow pypoolstation 0.8.0's API_SIGNS; values and the relay shape are guesses. Replace with a real, redacted /devices/<id> response (Phase 0).",
+  "alias": "Test pool",
+  "d1_name": "Cover",
+  "d2_name": "",
+  "vars": {
+    "ta": "27.4C",
+    "cn": "4.8g",
+    "mp": "7.25",
+    "sp": "7.20",
+    "mo": "712",
+    "so": "700",
+    "mh": "1.10",
+    "sh": "1.00",
+    "pa": "60",
+    "sn": "70",
+    "d1": "1",
+    "d2": "0",
+    "ac": "1",
+    "lu": "1",
+    "bu": "1",
+    "hu": "120",
+    "xu": "3400",
+    "fu": "0",
+    "r1": "1",
+    "r2": "0"
+  },
+  "relays": [
+    {"id": 11, "nombre": "Pump", "sign": "r1"},
+    {"id": 12, "nombre": "Lights", "sign": "r2"}
+  ]
+}

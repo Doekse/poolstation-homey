@@ -1,0 +1,53 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "UV Lamp",
+    "ar": "مصباح الأشعة فوق البنفسجية",
+    "da": "UV-lampe",
+    "de": "UV-Lampe",
+    "es": "Lámpara UV",
+    "fr": "Lampe UV",
+    "it": "Lampada UV",
+    "ko": "UV 램프",
+    "nl": "UV-lamp",
+    "no": "UV-lampe",
+    "pl": "Lampa UV",
+    "ru": "УФ-лампа",
+    "sv": "UV-lampa"
+  },
+  "titleTrue": {
+    "en": "Turned On",
+    "ar": "قيد التشغيل",
+    "da": "Tændt",
+    "de": "Eingeschaltet",
+    "es": "Encendida",
+    "fr": "Allumée",
+    "it": "Accesa",
+    "ko": "켜짐",
+    "nl": "Ingeschakeld",
+    "no": "Slått på",
+    "pl": "Włączona",
+    "ru": "Включена",
+    "sv": "Tänd"
+  },
+  "titleFalse": {
+    "en": "Turned Off",
+    "ar": "متوقف",
+    "da": "Slukket",
+    "de": "Ausgeschaltet",
+    "es": "Apagada",
+    "fr": "Éteinte",
+    "it": "Spenta",
+    "ko": "꺼짐",
+    "nl": "Uitgeschakeld",
+    "no": "Slått av",
+    "pl": "Wyłączona",
+    "ru": "Выключена",
+    "sv": "Släckt"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/uv_lamp.svg",
+  "insights": true
+}

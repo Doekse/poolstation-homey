@@ -1,0 +1,21 @@
+{
+  "errors": {
+    "missing_credentials": "Voer je e-mailadres en wachtwoord in.",
+    "login_failed": "Poolstation heeft het inloggen geweigerd. Controleer je e-mailadres en wachtwoord.",
+    "cannot_connect": "Poolstation is niet bereikbaar. Probeer het later opnieuw.",
+    "missing_code": "Voer de verificatiecode in.",
+    "invalid_code": "De verificatiecode is niet geaccepteerd. Probeer het opnieuw.",
+    "session_expired": "De inlogsessie is verlopen. Begin opnieuw.",
+    "repair_required": "Log opnieuw in via Repareren om weer met Poolstation te verbinden.",
+    "accessory_missing": "Het zwembad meldt dit accessoire niet meer.",
+    "set_failed": "Poolstation heeft de wijziging niet geaccepteerd. Probeer het opnieuw.",
+    "not_ready": "Het zwembad is nog niet geladen. Probeer het over een minuut opnieuw."
+  },
+  "notifications": {
+    "repair_required": "**Poolstation** vraagt je opnieuw in te loggen. Open een Poolstation-apparaat en kies Repareren."
+  },
+  "settings": {
+    "yes": "Ja",
+    "no": "Nee"
+  }
+}

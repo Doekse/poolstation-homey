@@ -1,0 +1,21 @@
+{
+  "errors": {
+    "missing_credentials": "Wpisz adres e-mail i hasło.",
+    "login_failed": "Poolstation odrzucił logowanie. Sprawdź adres e-mail i hasło.",
+    "cannot_connect": "Nie można połączyć się z Poolstation. Spróbuj później.",
+    "missing_code": "Wpisz kod weryfikacyjny.",
+    "invalid_code": "Kod weryfikacyjny nie został zaakceptowany. Spróbuj ponownie.",
+    "session_expired": "Sesja logowania wygasła. Zacznij od nowa.",
+    "repair_required": "Zaloguj się ponownie przez Napraw, aby połączyć się z Poolstation.",
+    "accessory_missing": "Basen nie zgłasza już tego akcesorium.",
+    "set_failed": "Poolstation nie zaakceptował zmiany. Spróbuj ponownie.",
+    "not_ready": "Basen nie został jeszcze wczytany. Spróbuj za minutę."
+  },
+  "notifications": {
+    "repair_required": "**Poolstation** wymaga ponownego zalogowania. Otwórz urządzenie Poolstation i wybierz Napraw."
+  },
+  "settings": {
+    "yes": "Tak",
+    "no": "Nie"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Lamp Hours (UV)",
+    "ar": "ساعات المصباح (الأشعة فوق البنفسجية)",
+    "da": "Lampetimer (UV)",
+    "de": "Lampenstunden (UV)",
+    "es": "Horas de la lámpara (UV)",
+    "fr": "Heures de la lampe (UV)",
+    "it": "Ore della lampada (UV)",
+    "ko": "램프 시간 (UV)",
+    "nl": "Lampuren (UV)",
+    "no": "Lampetimer (UV)",
+    "pl": "Godziny lampy (UV)",
+    "ru": "Часы работы лампы (УФ)",
+    "sv": "Lamptimmar (UV)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/measure_uv_hours.svg",
+  "insights": true,
+  "decimals": 0,
+  "units": {
+    "en": "h"
+  }
+}

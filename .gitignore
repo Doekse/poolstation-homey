@@ -1,0 +1,32 @@
+# Homey CLI build / compose output, all derived from .homeycompose
+/.homeybuild/
+/app.json
+
+# Homey Python runner (local/dev)
+/python-runner-dev.tar
+
+# Homey Python dependency cache (`homey app dependencies install`)
+/python_packages/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+
+# Node (Homey tooling)
+/node_modules/
+
+# IDEs / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

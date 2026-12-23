@@ -1,0 +1,25 @@
+{
+  "id": "uv_lamp_true",
+  "title": {
+    "en": "The UV lamp turned on",
+    "ar": "تم تشغيل مصباح الأشعة فوق البنفسجية",
+    "da": "UV-lampen tændte",
+    "de": "Die UV-Lampe hat sich eingeschaltet",
+    "es": "La lámpara UV se encendió",
+    "fr": "La lampe UV s'est allumée",
+    "it": "La lampada UV si è accesa",
+    "ko": "UV 램프가 켜지면",
+    "nl": "De UV-lamp is aangegaan",
+    "no": "UV-lampen slo seg på",
+    "pl": "Lampa UV się włączyła",
+    "ru": "УФ-лампа включилась",
+    "sv": "UV-lampan tändes"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=uv_lamp"
+    }
+  ]
+}

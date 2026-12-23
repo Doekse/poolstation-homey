@@ -1,0 +1,50 @@
+{
+  "id": "set_target_chlorine",
+  "title": {
+    "en": "Set the target chlorine to",
+    "ar": "اضبط الكلور المستهدف على",
+    "da": "Indstil mål-klor til",
+    "de": "Soll-Chlor einstellen auf",
+    "es": "Establecer cloro objetivo en",
+    "fr": "Régler le chlore cible sur",
+    "it": "Imposta il cloro obiettivo a",
+    "ko": "목표 염소 설정",
+    "nl": "Zet het doel-chloor op",
+    "no": "Sett mål-klor til",
+    "pl": "Ustaw docelowy chlor na",
+    "ru": "Установить целевой хлор на",
+    "sv": "Ställ in mål-klor till"
+  },
+  "titleFormatted": {
+    "en": "Set the target chlorine to [[target_chlorine]]",
+    "ar": "اضبط الكلور المستهدف على [[target_chlorine]]",
+    "da": "Indstil mål-klor til [[target_chlorine]]",
+    "de": "Soll-Chlor einstellen auf [[target_chlorine]]",
+    "es": "Establecer cloro objetivo en [[target_chlorine]]",
+    "fr": "Régler le chlore cible sur [[target_chlorine]]",
+    "it": "Imposta il cloro obiettivo a [[target_chlorine]]",
+    "ko": "목표 염소 설정: [[target_chlorine]]",
+    "nl": "Zet het doel-chloor op [[target_chlorine]]",
+    "no": "Sett mål-klor til [[target_chlorine]]",
+    "pl": "Ustaw docelowy chlor na [[target_chlorine]]",
+    "ru": "Установить целевой хлор на [[target_chlorine]]",
+    "sv": "Ställ in mål-klor till [[target_chlorine]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=target_chlorine"
+    },
+    {
+      "name": "target_chlorine",
+      "type": "range",
+      "min": 0.3,
+      "max": 3.5,
+      "step": 0.01,
+      "value": 1.0,
+      "label": "ppm",
+      "labelDecimals": 2
+    }
+  ]
+}

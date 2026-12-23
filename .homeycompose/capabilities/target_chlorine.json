@@ -1,0 +1,29 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Target Chlorine",
+    "ar": "الكلور المستهدف",
+    "da": "Mål-klor",
+    "de": "Soll-Chlor",
+    "es": "Cloro objetivo",
+    "fr": "Chlore cible",
+    "it": "Cloro obiettivo",
+    "ko": "목표 염소",
+    "nl": "Doel-chloor",
+    "no": "Mål-klor",
+    "pl": "Docelowy chlor",
+    "ru": "Целевой хлор",
+    "sv": "Mål-klor"
+  },
+  "getable": true,
+  "setable": true,
+  "uiComponent": "slider",
+  "insights": true,
+  "decimals": 2,
+  "min": 0.3,
+  "max": 3.5,
+  "step": 0.01,
+  "units": {
+    "en": "ppm"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Electrolysis",
+    "ar": "التحليل الكهربائي",
+    "da": "Elektrolyse",
+    "de": "Elektrolyse",
+    "es": "Electrólisis",
+    "fr": "Électrolyse",
+    "it": "Elettrolisi",
+    "ko": "전기분해",
+    "nl": "Elektrolyse",
+    "no": "Elektrolyse",
+    "pl": "Elektroliza",
+    "ru": "Электролиз",
+    "sv": "Elektrolys"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/measure_electrolysis.svg",
+  "insights": true,
+  "decimals": 0,
+  "units": {
+    "en": "%"
+  }
+}

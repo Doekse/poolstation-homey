@@ -1,0 +1,21 @@
+{
+  "errors": {
+    "missing_credentials": "Ange din e-postadress och ditt lösenord.",
+    "login_failed": "Poolstation nekade inloggningen. Kontrollera e-postadress och lösenord.",
+    "cannot_connect": "Kunde inte nå Poolstation. Försök igen senare.",
+    "missing_code": "Ange verifieringskoden.",
+    "invalid_code": "Verifieringskoden godtogs inte. Försök igen.",
+    "session_expired": "Inloggningssessionen har gått ut. Börja om.",
+    "repair_required": "Logga in igen via Reparera för att återansluta till Poolstation.",
+    "accessory_missing": "Poolen rapporterar inte längre detta tillbehör.",
+    "set_failed": "Poolstation godtog inte ändringen. Försök igen.",
+    "not_ready": "Poolen har inte lästs in ännu. Försök igen om en minut."
+  },
+  "notifications": {
+    "repair_required": "**Poolstation** behöver att du loggar in igen. Öppna en Poolstation-enhet och välj Reparera."
+  },
+  "settings": {
+    "yes": "Ja",
+    "no": "Nej"
+  }
+}

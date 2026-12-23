@@ -1,0 +1,29 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Target Production",
+    "ar": "الإنتاج المستهدف",
+    "da": "Målproduktion",
+    "de": "Soll-Produktion",
+    "es": "Producción objetivo",
+    "fr": "Production cible",
+    "it": "Produzione obiettivo",
+    "ko": "목표 생산량",
+    "nl": "Doelproductie",
+    "no": "Målproduksjon",
+    "pl": "Docelowa produkcja",
+    "ru": "Целевая производительность",
+    "sv": "Målproduktion"
+  },
+  "getable": true,
+  "setable": true,
+  "uiComponent": "slider",
+  "insights": true,
+  "decimals": 0,
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "units": {
+    "en": "%"
+  }
+}

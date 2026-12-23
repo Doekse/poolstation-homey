@@ -1,0 +1,29 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Target ORP",
+    "ar": "جهد الأكسدة والاختزال المستهدف",
+    "da": "Mål-redox",
+    "de": "Soll-Redox",
+    "es": "Redox objetivo",
+    "fr": "Redox cible",
+    "it": "Redox obiettivo",
+    "ko": "목표 ORP",
+    "nl": "Doel-redox",
+    "no": "Mål-redoks",
+    "pl": "Docelowy redoks",
+    "ru": "Целевой ОВП",
+    "sv": "Mål-redox"
+  },
+  "getable": true,
+  "setable": true,
+  "uiComponent": "slider",
+  "insights": true,
+  "decimals": 0,
+  "min": 600,
+  "max": 850,
+  "step": 1,
+  "units": {
+    "en": "mV"
+  }
+}

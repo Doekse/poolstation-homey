@@ -1,0 +1,27 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Chlorine Level",
+    "ar": "مستوى الكلور",
+    "da": "Kloniveau",
+    "de": "Chlorgehalt",
+    "es": "Nivel de cloro",
+    "fr": "Taux de chlore",
+    "it": "Livello di cloro",
+    "ko": "염소 농도",
+    "nl": "Chloorgehalte",
+    "no": "Klornivå",
+    "pl": "Poziom chloru",
+    "ru": "Уровень хлора",
+    "sv": "Klorhalt"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/measure_chlorine.svg",
+  "insights": true,
+  "decimals": 2,
+  "units": {
+    "en": "ppm"
+  }
+}

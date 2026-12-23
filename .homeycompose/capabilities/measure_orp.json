@@ -1,0 +1,27 @@
+{
+  "type": "number",
+  "title": {
+    "en": "ORP",
+    "ar": "جهد الأكسدة والاختزال",
+    "da": "Redox",
+    "de": "Redox",
+    "es": "Redox",
+    "fr": "Redox",
+    "it": "Redox",
+    "ko": "ORP",
+    "nl": "Redox",
+    "no": "Redoks",
+    "pl": "Redoks",
+    "ru": "ОВП",
+    "sv": "Redox"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/capabilities/measure_orp.svg",
+  "insights": true,
+  "decimals": 0,
+  "units": {
+    "en": "mV"
+  }
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "type": "group",
+    "label": {
+      "en": "Device information",
+      "ar": "معلومات الجهاز",
+      "da": "Enhedsoplysninger",
+      "de": "Geräteinformationen",
+      "es": "Información del dispositivo",
+      "fr": "Informations sur l'appareil",
+      "it": "Informazioni sul dispositivo",
+      "ko": "기기 정보",
+      "nl": "Apparaatinformatie",
+      "no": "Enhetsinformasjon",
+      "pl": "Informacje o urządzeniu",
+      "ru": "Информация об устройстве",
+      "sv": "Enhetsinformation"
+    },
+    "children": [
+      {
+        "id": "pool_id",
+        "type": "label",
+        "label": {
+          "en": "Pool ID",
+          "ar": "معرّف المسبح",
+          "da": "Pool-ID",
+          "de": "Pool-ID",
+          "es": "ID de la piscina",
+          "fr": "ID de la piscine",
+          "it": "ID piscina",
+          "ko": "수영장 ID",
+          "nl": "Zwembad-ID",
+          "no": "Basseng-ID",
+          "pl": "ID basenu",
+          "ru": "ID бассейна",
+          "sv": "Pool-ID"
+        },
+        "hint": {
+          "en": "The ID Poolstation uses for your pool.",
+          "ar": "المعرّف الذي يستخدمه Poolstation لمسبحك.",
+          "da": "Det ID, Poolstation bruger til din pool.",
+          "de": "Die ID, die Poolstation für deinen Pool verwendet.",
+          "es": "El ID que Poolstation usa para tu piscina.",
+          "fr": "L'identifiant que Poolstation utilise pour votre piscine.",
+          "it": "L'ID che Poolstation usa per la tua piscina.",
+          "ko": "Poolstation이 수영장을 구분하는 ID입니다.",
+          "nl": "Het ID dat Poolstation voor je zwembad gebruikt.",
+          "no": "ID-en Poolstation bruker for bassenget ditt.",
+          "pl": "Identyfikator, którego Poolstation używa dla Twojego basenu.",
+          "ru": "Идентификатор, под которым Poolstation знает ваш бассейн.",
+          "sv": "ID:t som Poolstation använder för din pool."
+        },
+        "value": "-"
+      },
+      {
+        "id": "pool_name",
+        "type": "label",
+        "label": {
+          "en": "Pool name",
+          "ar": "اسم المسبح",
+          "da": "Poolnavn",
+          "de": "Poolname",
+          "es": "Nombre de la piscina",
+          "fr": "Nom de la piscine",
+          "it": "Nome piscina",
+          "ko": "수영장 이름",
+          "nl": "Naam zwembad",
+          "no": "Bassengnavn",
+          "pl": "Nazwa basenu",
+          "ru": "Название бассейна",
+          "sv": "Poolnamn"
+        },
+        "hint": {
+          "en": "The name of your pool in the Poolstation app.",
+          "ar": "اسم مسبحك في تطبيق Poolstation.",
+          "da": "Navnet på din pool i Poolstation-appen.",
+          "de": "Der Name deines Pools in der Poolstation-App.",
+          "es": "El nombre de tu piscina en la app de Poolstation.",
+          "fr": "Le nom de votre piscine dans l'app Poolstation.",
+          "it": "Il nome della tua piscina nell'app Poolstation.",
+          "ko": "Poolstation 앱에 표시되는 수영장 이름입니다.",
+          "nl": "De naam van je zwembad in de Poolstation-app.",
+          "no": "Navnet på bassenget ditt i Poolstation-appen.",
+          "pl": "Nazwa Twojego basenu w aplikacji Poolstation.",
+          "ru": "Название вашего бассейна в приложении Poolstation.",
+          "sv": "Namnet på din pool i Poolstation-appen."
+        },
+        "value": "-"
+      },
+      {
+        "id": "uv_installed",
+        "type": "label",
+        "label": {
+          "en": "UV lamp installed",
+          "ar": "مصباح الأشعة فوق البنفسجية مثبّت",
+          "da": "UV-lampe installeret",
+          "de": "UV-Lampe vorhanden",
+          "es": "Lámpara UV instalada",
+          "fr": "Lampe UV installée",
+          "it": "Lampada UV installata",
+          "ko": "UV 램프 설치됨",
+          "nl": "UV-lamp aanwezig",
+          "no": "UV-lampe installert",
+          "pl": "Lampa UV zainstalowana",
+          "ru": "УФ-лампа установлена",
+          "sv": "UV-lampa installerad"
+        },
+        "hint": {
+          "en": "Whether Poolstation reports a UV lamp for your pool.",
+          "ar": "هل يُبلغ Poolstation عن وجود مصباح أشعة فوق بنفسجية في مسبحك.",
+          "da": "Om Poolstation melder, at din pool har en UV-lampe.",
+          "de": "Ob Poolstation eine UV-Lampe für deinen Pool meldet.",
+          "es": "Si Poolstation indica que tu piscina tiene una lámpara UV.",
+          "fr": "Indique si Poolstation signale une lampe UV pour votre piscine.",
+          "it": "Indica se Poolstation segnala una lampada UV per la tua piscina.",
+          "ko": "Poolstation이 수영장에 UV 램프가 있다고 알려 주는지 보여 줍니다.",
+          "nl": "Of Poolstation een UV-lamp voor je zwembad meldt.",
+          "no": "Om Poolstation melder at bassenget ditt har en UV-lampe.",
+          "pl": "Czy Poolstation zgłasza lampę UV w Twoim basenie.",
+          "ru": "Сообщает ли Poolstation, что в вашем бассейне есть УФ-лампа.",
+          "sv": "Om Poolstation rapporterar att din pool har en UV-lampa."
+        },
+        "value": "-"
+      },
+      {
+        "id": "relay_count",
+        "type": "label",
+        "label": {
+          "en": "Accessories",
+          "ar": "الملحقات",
+          "da": "Tilbehør",
+          "de": "Zubehör",
+          "es": "Accesorios",
+          "fr": "Accessoires",
+          "it": "Accessori",
+          "ko": "액세서리",
+          "nl": "Accessoires",
+          "no": "Tilbehør",
+          "pl": "Akcesoria",
+          "ru": "Аксессуары",
+          "sv": "Tillbehör"
+        },
+        "hint": {
+          "en": "The number of accessories (relays) your pool has.",
+          "ar": "عدد الملحقات (المرحلات) في مسبحك.",
+          "da": "Antallet af tilbehør (relæer) i din pool.",
+          "de": "Die Anzahl der Zubehörteile (Relais) deines Pools.",
+          "es": "El número de accesorios (relés) de tu piscina.",
+          "fr": "Le nombre d'accessoires (relais) de votre piscine.",
+          "it": "Il numero di accessori (relè) della tua piscina.",
+          "ko": "수영장에 있는 액세서리(릴레이)의 수입니다.",
+          "nl": "Het aantal accessoires (relais) van je zwembad.",
+          "no": "Antallet tilbehør (reléer) i bassenget ditt.",
+          "pl": "Liczba akcesoriów (przekaźników) w Twoim basenie.",
+          "ru": "Количество аксессуаров (реле) в вашем бассейне.",
+          "sv": "Antalet tillbehör (reläer) i din pool."
+        },
+        "value": "-"
+      }
+    ]
+  }
+]

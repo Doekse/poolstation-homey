@@ -1,0 +1,21 @@
+{
+  "errors": {
+    "missing_credentials": "Enter your e-mail address and password.",
+    "login_failed": "Poolstation rejected the login. Check your e-mail address and password.",
+    "cannot_connect": "Could not reach Poolstation. Try again later.",
+    "missing_code": "Enter the verification code.",
+    "invalid_code": "The verification code was not accepted. Try again.",
+    "session_expired": "The login session expired. Start again.",
+    "repair_required": "Log in again via Repair to reconnect to Poolstation.",
+    "accessory_missing": "The pool no longer reports this accessory.",
+    "set_failed": "Poolstation did not accept the change. Try again.",
+    "not_ready": "The pool has not been loaded yet. Try again in a minute."
+  },
+  "notifications": {
+    "repair_required": "**Poolstation** needs you to log in again. Open a Poolstation device and choose Repair."
+  },
+  "settings": {
+    "yes": "Yes",
+    "no": "No"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "target_orp_changed",
+  "title": {
+    "en": "The target ORP changed",
+    "ar": "تغيّر جهد الأكسدة والاختزال المستهدف",
+    "da": "Mål-redox ændrede sig",
+    "de": "Der Soll-Redox hat sich geändert",
+    "es": "El redox objetivo cambió",
+    "fr": "Le redox cible a changé",
+    "it": "Il redox obiettivo è cambiato",
+    "ko": "목표 ORP가 변경되면",
+    "nl": "De doel-redox is veranderd",
+    "no": "Mål-redoks endret seg",
+    "pl": "Zmienił się docelowy redoks",
+    "ru": "Целевой ОВП изменился",
+    "sv": "Mål-redox ändrades"
+  },
+  "tokens": [
+    {
+      "name": "target_orp",
+      "title": {
+        "en": "Target ORP",
+        "ar": "جهد الأكسدة والاختزال المستهدف",
+        "da": "Mål-redox",
+        "de": "Soll-Redox",
+        "es": "Redox objetivo",
+        "fr": "Redox cible",
+        "it": "Redox obiettivo",
+        "ko": "목표 ORP",
+        "nl": "Doel-redox",
+        "no": "Mål-redoks",
+        "pl": "Docelowy redoks",
+        "ru": "Целевой ОВП",
+        "sv": "Mål-redox"
+      },
+      "type": "number",
+      "example": 700
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=target_orp"
+    }
+  ]
+}

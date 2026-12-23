@@ -1,0 +1,21 @@
+{
+  "errors": {
+    "missing_credentials": "Inserisci indirizzo e-mail e password.",
+    "login_failed": "Poolstation ha rifiutato l'accesso. Controlla indirizzo e-mail e password.",
+    "cannot_connect": "Impossibile raggiungere Poolstation. Riprova più tardi.",
+    "missing_code": "Inserisci il codice di verifica.",
+    "invalid_code": "Il codice di verifica non è stato accettato. Riprova.",
+    "session_expired": "La sessione di accesso è scaduta. Ricomincia.",
+    "repair_required": "Accedi di nuovo tramite Ripara per ricollegarti a Poolstation.",
+    "accessory_missing": "La piscina non segnala più questo accessorio.",
+    "set_failed": "Poolstation non ha accettato la modifica. Riprova.",
+    "not_ready": "La piscina non è ancora stata caricata. Riprova tra un minuto."
+  },
+  "notifications": {
+    "repair_required": "**Poolstation** richiede un nuovo accesso. Apri un dispositivo Poolstation e scegli Ripara."
+  },
+  "settings": {
+    "yes": "Sì",
+    "no": "No"
+  }
+}

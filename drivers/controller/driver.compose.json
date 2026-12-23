@@ -1,0 +1,173 @@
+{
+  "name": {
+    "en": "Controller",
+    "ar": "وحدة التحكم",
+    "da": "Controller",
+    "de": "Controller",
+    "es": "Controlador",
+    "fr": "Contrôleur",
+    "it": "Controller",
+    "ko": "컨트롤러",
+    "nl": "Controller",
+    "no": "Kontroller",
+    "pl": "Sterownik",
+    "ru": "Контроллер",
+    "sv": "Kontroller"
+  },
+  "class": "sensor",
+  "capabilities": [
+    "measure_temperature",
+    "measure_ph",
+    "target_ph",
+    "measure_orp",
+    "target_orp",
+    "measure_chlorine",
+    "target_chlorine",
+    "measure_salt",
+    "measure_electrolysis",
+    "target_production",
+    "uv_lamp",
+    "measure_uv_hours",
+    "meter_uv_hours",
+    "alarm_problem.waterflow",
+    "alarm_problem.uv_ballast",
+    "alarm_problem.uv_fuse",
+    "digital_input.1",
+    "digital_input.2",
+    "digital_input.3",
+    "digital_input.4"
+  ],
+  "capabilitiesOptions": {
+    "alarm_problem.waterflow": {
+      "title": {
+        "en": "Problem (Water Flow)",
+        "ar": "مشكلة (تدفق المياه)",
+        "da": "Problem (vandgennemstrømning)",
+        "de": "Problem (Wasserdurchfluss)",
+        "es": "Problema (caudal de agua)",
+        "fr": "Problème (débit d'eau)",
+        "it": "Problema (flusso dell'acqua)",
+        "ko": "문제 (물 흐름)",
+        "nl": "Probleem (waterdoorstroming)",
+        "no": "Problem (vanngjennomstrømning)",
+        "pl": "Problem (przepływ wody)",
+        "ru": "Проблема (поток воды)",
+        "sv": "Problem (vattenflöde)"
+      }
+    },
+    "alarm_problem.uv_ballast": {
+      "title": {
+        "en": "Problem (UV Ballast)",
+        "ar": "مشكلة (بالاست الأشعة فوق البنفسجية)",
+        "da": "Problem (UV-forkobling)",
+        "de": "Problem (UV-Vorschaltgerät)",
+        "es": "Problema (balasto UV)",
+        "fr": "Problème (ballast UV)",
+        "it": "Problema (reattore UV)",
+        "ko": "문제 (UV 안정기)",
+        "nl": "Probleem (UV-voorschakelapparaat)",
+        "no": "Problem (UV-forkobling)",
+        "pl": "Problem (statecznik UV)",
+        "ru": "Проблема (балласт УФ-лампы)",
+        "sv": "Problem (UV-förkopplingsdon)"
+      }
+    },
+    "alarm_problem.uv_fuse": {
+      "title": {
+        "en": "Problem (UV Fuse)",
+        "ar": "مشكلة (منصهر الأشعة فوق البنفسجية)",
+        "da": "Problem (UV-sikring)",
+        "de": "Problem (UV-Sicherung)",
+        "es": "Problema (fusible UV)",
+        "fr": "Problème (fusible UV)",
+        "it": "Problema (fusibile UV)",
+        "ko": "문제 (UV 퓨즈)",
+        "nl": "Probleem (UV-zekering)",
+        "no": "Problem (UV-sikring)",
+        "pl": "Problem (bezpiecznik UV)",
+        "ru": "Проблема (предохранитель УФ-лампы)",
+        "sv": "Problem (UV-säkring)"
+      }
+    },
+    "digital_input.1": {
+      "icon": "/assets/capabilities/digital_input.1.svg",
+      "title": {
+        "en": "Digital Input 1",
+        "ar": "مدخل رقمي 1",
+        "da": "Digital indgang 1",
+        "de": "Digitaler Eingang 1",
+        "es": "Entrada digital 1",
+        "fr": "Entrée numérique 1",
+        "it": "Ingresso digitale 1",
+        "ko": "디지털 입력 1",
+        "nl": "Digitale ingang 1",
+        "no": "Digital inngang 1",
+        "pl": "Wejście cyfrowe 1",
+        "ru": "Цифровой вход 1",
+        "sv": "Digital ingång 1"
+      }
+    },
+    "digital_input.2": {
+      "icon": "/assets/capabilities/digital_input.2.svg",
+      "title": {
+        "en": "Digital Input 2",
+        "ar": "مدخل رقمي 2",
+        "da": "Digital indgang 2",
+        "de": "Digitaler Eingang 2",
+        "es": "Entrada digital 2",
+        "fr": "Entrée numérique 2",
+        "it": "Ingresso digitale 2",
+        "ko": "디지털 입력 2",
+        "nl": "Digitale ingang 2",
+        "no": "Digital inngang 2",
+        "pl": "Wejście cyfrowe 2",
+        "ru": "Цифровой вход 2",
+        "sv": "Digital ingång 2"
+      }
+    },
+    "digital_input.3": {
+      "icon": "/assets/capabilities/digital_input.3.svg",
+      "title": {
+        "en": "Digital Input 3",
+        "ar": "مدخل رقمي 3",
+        "da": "Digital indgang 3",
+        "de": "Digitaler Eingang 3",
+        "es": "Entrada digital 3",
+        "fr": "Entrée numérique 3",
+        "it": "Ingresso digitale 3",
+        "ko": "디지털 입력 3",
+        "nl": "Digitale ingang 3",
+        "no": "Digital inngang 3",
+        "pl": "Wejście cyfrowe 3",
+        "ru": "Цифровой вход 3",
+        "sv": "Digital ingång 3"
+      }
+    },
+    "digital_input.4": {
+      "icon": "/assets/capabilities/digital_input.4.svg",
+      "title": {
+        "en": "Digital Input 4",
+        "ar": "مدخل رقمي 4",
+        "da": "Digital indgang 4",
+        "de": "Digitaler Eingang 4",
+        "es": "Entrada digital 4",
+        "fr": "Entrée numérique 4",
+        "it": "Ingresso digitale 4",
+        "ko": "디지털 입력 4",
+        "nl": "Digitale ingang 4",
+        "no": "Digital inngang 4",
+        "pl": "Wejście cyfrowe 4",
+        "ru": "Цифровой вход 4",
+        "sv": "Digital ingång 4"
+      }
+    }
+  },
+  "images": {
+    "small": "/drivers/controller/assets/images/small.png",
+    "large": "/drivers/controller/assets/images/large.png",
+    "xlarge": "/drivers/controller/assets/images/xlarge.png"
+  },
+  "$extends": [
+    "poolstation-account"
+  ]
+}

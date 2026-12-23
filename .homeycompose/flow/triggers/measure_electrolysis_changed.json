@@ -1,0 +1,47 @@
+{
+  "id": "measure_electrolysis_changed",
+  "title": {
+    "en": "The electrolysis level changed",
+    "ar": "تغيّر مستوى التحليل الكهربائي",
+    "da": "Elektrolyseniveauet ændrede sig",
+    "de": "Der Elektrolysegrad hat sich geändert",
+    "es": "El nivel de electrólisis cambió",
+    "fr": "Le niveau d'électrolyse a changé",
+    "it": "Il livello di elettrolisi è cambiato",
+    "ko": "전기분해 수준이 변경되면",
+    "nl": "Het elektrolyseniveau is veranderd",
+    "no": "Elektrolysenivået endret seg",
+    "pl": "Zmienił się poziom elektrolizy",
+    "ru": "Уровень электролиза изменился",
+    "sv": "Elektrolysnivån ändrades"
+  },
+  "tokens": [
+    {
+      "name": "measure_electrolysis",
+      "title": {
+        "en": "Electrolysis",
+        "ar": "التحليل الكهربائي",
+        "da": "Elektrolyse",
+        "de": "Elektrolyse",
+        "es": "Electrólisis",
+        "fr": "Électrolyse",
+        "it": "Elettrolisi",
+        "ko": "전기분해",
+        "nl": "Elektrolyse",
+        "no": "Elektrolyse",
+        "pl": "Elektroliza",
+        "ru": "Электролиз",
+        "sv": "Elektrolys"
+      },
+      "type": "number",
+      "example": 60
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=measure_electrolysis"
+    }
+  ]
+}

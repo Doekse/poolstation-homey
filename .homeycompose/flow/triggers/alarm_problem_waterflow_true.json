@@ -1,0 +1,26 @@
+{
+  "id": "alarm_problem_waterflow_true",
+  "highlight": true,
+  "title": {
+    "en": "A problem with the water flow is detected",
+    "ar": "تم اكتشاف مشكلة في تدفق المياه",
+    "da": "Et problem med vandgennemstrømningen er opdaget",
+    "de": "Ein Problem mit dem Wasserdurchfluss wird erkannt",
+    "es": "Se ha detectado un problema con el caudal de agua",
+    "fr": "Un problème avec le débit d'eau est détecté",
+    "it": "È stato rilevato un problema con il flusso dell'acqua",
+    "ko": "물 흐름에 이상이 감지되면",
+    "nl": "Er is een probleem met de waterdoorstroming gedetecteerd",
+    "no": "Et problem med vanngjennomstrømningen er registrert",
+    "pl": "Wykryto problem z przepływem wody",
+    "ru": "Обнаружена проблема с потоком воды",
+    "sv": "Ett problem med vattenflödet har upptäckts"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller"
+    }
+  ]
+}

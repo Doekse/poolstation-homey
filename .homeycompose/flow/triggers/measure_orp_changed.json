@@ -1,0 +1,48 @@
+{
+  "id": "measure_orp_changed",
+  "highlight": true,
+  "title": {
+    "en": "The ORP changed",
+    "ar": "تغيّر جهد الأكسدة والاختزال",
+    "da": "Redox ændrede sig",
+    "de": "Der Redoxwert hat sich geändert",
+    "es": "El redox cambió",
+    "fr": "Le redox a changé",
+    "it": "Il redox è cambiato",
+    "ko": "ORP가 변경되면",
+    "nl": "De redoxwaarde is veranderd",
+    "no": "Redoks endret seg",
+    "pl": "Redoks się zmienił",
+    "ru": "ОВП изменился",
+    "sv": "Redox ändrades"
+  },
+  "tokens": [
+    {
+      "name": "measure_orp",
+      "title": {
+        "en": "ORP",
+        "ar": "جهد الأكسدة والاختزال",
+        "da": "Redox",
+        "de": "Redox",
+        "es": "Redox",
+        "fr": "Redox",
+        "it": "Redox",
+        "ko": "ORP",
+        "nl": "Redox",
+        "no": "Redoks",
+        "pl": "Redoks",
+        "ru": "ОВП",
+        "sv": "Redox"
+      },
+      "type": "number",
+      "example": 700
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=measure_orp"
+    }
+  ]
+}

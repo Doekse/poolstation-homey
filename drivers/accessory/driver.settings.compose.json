@@ -1,0 +1,162 @@
+[
+  {
+    "type": "group",
+    "label": {
+      "en": "Device information",
+      "ar": "معلومات الجهاز",
+      "da": "Enhedsoplysninger",
+      "de": "Geräteinformationen",
+      "es": "Información del dispositivo",
+      "fr": "Informations sur l'appareil",
+      "it": "Informazioni sul dispositivo",
+      "ko": "기기 정보",
+      "nl": "Apparaatinformatie",
+      "no": "Enhetsinformasjon",
+      "pl": "Informacje o urządzeniu",
+      "ru": "Информация об устройстве",
+      "sv": "Enhetsinformation"
+    },
+    "children": [
+      {
+        "id": "pool_id",
+        "type": "label",
+        "label": {
+          "en": "Pool ID",
+          "ar": "معرّف المسبح",
+          "da": "Pool-ID",
+          "de": "Pool-ID",
+          "es": "ID de la piscina",
+          "fr": "ID de la piscine",
+          "it": "ID piscina",
+          "ko": "수영장 ID",
+          "nl": "Zwembad-ID",
+          "no": "Basseng-ID",
+          "pl": "ID basenu",
+          "ru": "ID бассейна",
+          "sv": "Pool-ID"
+        },
+        "hint": {
+          "en": "The ID Poolstation uses for your pool.",
+          "ar": "المعرّف الذي يستخدمه Poolstation لمسبحك.",
+          "da": "Det ID, Poolstation bruger til din pool.",
+          "de": "Die ID, die Poolstation für deinen Pool verwendet.",
+          "es": "El ID que Poolstation usa para tu piscina.",
+          "fr": "L'identifiant que Poolstation utilise pour votre piscine.",
+          "it": "L'ID che Poolstation usa per la tua piscina.",
+          "ko": "Poolstation이 수영장을 구분하는 ID입니다.",
+          "nl": "Het ID dat Poolstation voor je zwembad gebruikt.",
+          "no": "ID-en Poolstation bruker for bassenget ditt.",
+          "pl": "Identyfikator, którego Poolstation używa dla Twojego basenu.",
+          "ru": "Идентификатор, под которым Poolstation знает ваш бассейн.",
+          "sv": "ID:t som Poolstation använder för din pool."
+        },
+        "value": "-"
+      },
+      {
+        "id": "pool_name",
+        "type": "label",
+        "label": {
+          "en": "Pool name",
+          "ar": "اسم المسبح",
+          "da": "Poolnavn",
+          "de": "Poolname",
+          "es": "Nombre de la piscina",
+          "fr": "Nom de la piscine",
+          "it": "Nome piscina",
+          "ko": "수영장 이름",
+          "nl": "Naam zwembad",
+          "no": "Bassengnavn",
+          "pl": "Nazwa basenu",
+          "ru": "Название бассейна",
+          "sv": "Poolnamn"
+        },
+        "hint": {
+          "en": "The name of your pool in the Poolstation app.",
+          "ar": "اسم مسبحك في تطبيق Poolstation.",
+          "da": "Navnet på din pool i Poolstation-appen.",
+          "de": "Der Name deines Pools in der Poolstation-App.",
+          "es": "El nombre de tu piscina en la app de Poolstation.",
+          "fr": "Le nom de votre piscine dans l'app Poolstation.",
+          "it": "Il nome della tua piscina nell'app Poolstation.",
+          "ko": "Poolstation 앱에 표시되는 수영장 이름입니다.",
+          "nl": "De naam van je zwembad in de Poolstation-app.",
+          "no": "Navnet på bassenget ditt i Poolstation-appen.",
+          "pl": "Nazwa Twojego basenu w aplikacji Poolstation.",
+          "ru": "Название вашего бассейна в приложении Poolstation.",
+          "sv": "Namnet på din pool i Poolstation-appen."
+        },
+        "value": "-"
+      },
+      {
+        "id": "relay_id",
+        "type": "label",
+        "label": {
+          "en": "Relay ID",
+          "ar": "معرّف المرحل",
+          "da": "Relæ-ID",
+          "de": "Relais-ID",
+          "es": "ID del relé",
+          "fr": "ID du relais",
+          "it": "ID relè",
+          "ko": "릴레이 ID",
+          "nl": "Relais-ID",
+          "no": "Relé-ID",
+          "pl": "ID przekaźnika",
+          "ru": "ID реле",
+          "sv": "Relä-ID"
+        },
+        "hint": {
+          "en": "The ID Poolstation uses for this accessory.",
+          "ar": "المعرّف الذي يستخدمه Poolstation لهذا الملحق.",
+          "da": "Det ID, Poolstation bruger til dette tilbehør.",
+          "de": "Die ID, die Poolstation für dieses Zubehör verwendet.",
+          "es": "El ID que Poolstation usa para este accesorio.",
+          "fr": "L'identifiant que Poolstation utilise pour cet accessoire.",
+          "it": "L'ID che Poolstation usa per questo accessorio.",
+          "ko": "Poolstation이 이 액세서리를 구분하는 ID입니다.",
+          "nl": "Het ID dat Poolstation voor dit accessoire gebruikt.",
+          "no": "ID-en Poolstation bruker for dette tilbehøret.",
+          "pl": "Identyfikator, którego Poolstation używa dla tego akcesorium.",
+          "ru": "Идентификатор, под которым Poolstation знает этот аксессуар.",
+          "sv": "ID:t som Poolstation använder för det här tillbehöret."
+        },
+        "value": "-"
+      },
+      {
+        "id": "relay_name",
+        "type": "label",
+        "label": {
+          "en": "Relay name",
+          "ar": "اسم المرحل",
+          "da": "Relænavn",
+          "de": "Relaisname",
+          "es": "Nombre del relé",
+          "fr": "Nom du relais",
+          "it": "Nome relè",
+          "ko": "릴레이 이름",
+          "nl": "Relaisnaam",
+          "no": "Relénavn",
+          "pl": "Nazwa przekaźnika",
+          "ru": "Название реле",
+          "sv": "Relänamn"
+        },
+        "hint": {
+          "en": "The name of this accessory in the Poolstation app.",
+          "ar": "اسم هذا الملحق في تطبيق Poolstation.",
+          "da": "Navnet på dette tilbehør i Poolstation-appen.",
+          "de": "Der Name dieses Zubehörs in der Poolstation-App.",
+          "es": "El nombre de este accesorio en la app de Poolstation.",
+          "fr": "Le nom de cet accessoire dans l'app Poolstation.",
+          "it": "Il nome di questo accessorio nell'app Poolstation.",
+          "ko": "Poolstation 앱에 표시되는 이 액세서리의 이름입니다.",
+          "nl": "De naam van dit accessoire in de Poolstation-app.",
+          "no": "Navnet på dette tilbehøret i Poolstation-appen.",
+          "pl": "Nazwa tego akcesorium w aplikacji Poolstation.",
+          "ru": "Название этого аксессуара в приложении Poolstation.",
+          "sv": "Namnet på det här tillbehöret i Poolstation-appen."
+        },
+        "value": "-"
+      }
+    ]
+  }
+]

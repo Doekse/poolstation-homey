@@ -1,0 +1,21 @@
+{
+  "errors": {
+    "missing_credentials": "Gib deine E-Mail-Adresse und dein Passwort ein.",
+    "login_failed": "Poolstation hat die Anmeldung abgelehnt. Prüfe deine E-Mail-Adresse und dein Passwort.",
+    "cannot_connect": "Poolstation ist nicht erreichbar. Versuche es später erneut.",
+    "missing_code": "Gib den Bestätigungscode ein.",
+    "invalid_code": "Der Bestätigungscode wurde nicht akzeptiert. Versuche es erneut.",
+    "session_expired": "Die Anmeldesitzung ist abgelaufen. Beginne von vorn.",
+    "repair_required": "Melde dich über Reparieren erneut an, um Poolstation wieder zu verbinden.",
+    "accessory_missing": "Der Pool meldet dieses Zubehör nicht mehr.",
+    "set_failed": "Poolstation hat die Änderung nicht übernommen. Versuche es erneut.",
+    "not_ready": "Der Pool wurde noch nicht geladen. Versuche es in einer Minute erneut."
+  },
+  "notifications": {
+    "repair_required": "**Poolstation** benötigt eine erneute Anmeldung. Öffne ein Poolstation-Gerät und wähle Reparieren."
+  },
+  "settings": {
+    "yes": "Ja",
+    "no": "Nein"
+  }
+}

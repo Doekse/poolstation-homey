@@ -1,0 +1,25 @@
+{
+  "id": "alarm_problem_uv_fuse_false",
+  "title": {
+    "en": "The problem with the UV fuse is solved",
+    "ar": "تم حل المشكلة في منصهر الأشعة فوق البنفسجية",
+    "da": "Problemet med UV-sikringen er løst",
+    "de": "Das Problem mit der UV-Sicherung ist gelöst",
+    "es": "Se ha resuelto el problema con el fusible UV",
+    "fr": "Le problème avec le fusible UV est résolu",
+    "it": "Il problema con il fusibile UV è risolto",
+    "ko": "UV 퓨즈의 이상이 해소되면",
+    "nl": "Het probleem met de UV-zekering is opgelost",
+    "no": "Problemet med UV-sikringen er løst",
+    "pl": "Problem z bezpiecznikiem UV został rozwiązany",
+    "ru": "Проблема с предохранителем УФ-лампы решена",
+    "sv": "Problemet med UV-säkringen är löst"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=uv_lamp"
+    }
+  ]
+}

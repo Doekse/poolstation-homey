@@ -1,0 +1,47 @@
+{
+  "id": "meter_uv_hours_changed",
+  "title": {
+    "en": "The total UV lamp hours changed",
+    "ar": "تغيّر إجمالي ساعات مصباح الأشعة فوق البنفسجية",
+    "da": "UV-lampens samlede timer ændrede sig",
+    "de": "Die gesamten UV-Lampenstunden haben sich geändert",
+    "es": "Las horas totales de la lámpara UV cambiaron",
+    "fr": "Les heures totales de la lampe UV ont changé",
+    "it": "Le ore totali della lampada UV sono cambiate",
+    "ko": "총 UV 램프 시간이 변경되면",
+    "nl": "De totale lampuren van de UV-lamp zijn veranderd",
+    "no": "Totale timer for UV-lampen endret seg",
+    "pl": "Zmieniły się łączne godziny lampy UV",
+    "ru": "Общее время работы УФ-лампы изменилось",
+    "sv": "UV-lampans totala timmar ändrades"
+  },
+  "tokens": [
+    {
+      "name": "meter_uv_hours",
+      "title": {
+        "en": "Total Lamp Hours (UV)",
+        "ar": "إجمالي ساعات المصباح (الأشعة فوق البنفسجية)",
+        "da": "Lampetimer i alt (UV)",
+        "de": "Lampenstunden gesamt (UV)",
+        "es": "Horas totales de la lámpara (UV)",
+        "fr": "Heures totales de la lampe (UV)",
+        "it": "Ore totali della lampada (UV)",
+        "ko": "총 램프 시간 (UV)",
+        "nl": "Totale lampuren (UV)",
+        "no": "Lampetimer totalt (UV)",
+        "pl": "Łączne godziny lampy (UV)",
+        "ru": "Общее время работы лампы (УФ)",
+        "sv": "Lamptimmar totalt (UV)"
+      },
+      "type": "number",
+      "example": 4800
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=meter_uv_hours"
+    }
+  ]
+}

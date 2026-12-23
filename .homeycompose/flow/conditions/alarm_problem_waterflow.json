@@ -1,0 +1,25 @@
+{
+  "id": "alarm_problem_waterflow",
+  "title": {
+    "en": "There !{{is|isn't}} a problem with the water flow",
+    "ar": "!{{توجد|لا توجد}} مشكلة في تدفق المياه",
+    "da": "Der !{{er|er ikke}} et problem med vandgennemstrømningen",
+    "de": "Es gibt !{{ein|kein}} Problem mit dem Wasserdurchfluss",
+    "es": "!{{Hay un problema|No hay ningún problema}} con el caudal de agua",
+    "fr": "Il !{{y a un problème|n'y a pas de problème}} avec le débit d'eau",
+    "it": "!{{C'è un|Non c'è nessun}} problema con il flusso dell'acqua",
+    "ko": "!{{물 흐름에 이상이 있음|물 흐름에 이상이 없음}}",
+    "nl": "Er is !{{een|geen}} probleem met de waterdoorstroming",
+    "no": "Det !{{er|er ikke}} et problem med vanngjennomstrømningen",
+    "pl": "!{{Występuje|Nie występuje}} problem z przepływem wody",
+    "ru": "!{{Есть проблема|Нет проблемы}} с потоком воды",
+    "sv": "Det !{{är|är inte}} ett problem med vattenflödet"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller"
+    }
+  ]
+}

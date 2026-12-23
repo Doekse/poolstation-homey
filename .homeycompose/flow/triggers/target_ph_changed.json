@@ -1,0 +1,47 @@
+{
+  "id": "target_ph_changed",
+  "title": {
+    "en": "The target pH changed",
+    "ar": "تغيّرت درجة الحموضة المستهدفة",
+    "da": "Mål-pH ændrede sig",
+    "de": "Der Soll-pH hat sich geändert",
+    "es": "El pH objetivo cambió",
+    "fr": "Le pH cible a changé",
+    "it": "Il pH obiettivo è cambiato",
+    "ko": "목표 pH가 변경되면",
+    "nl": "De doel-pH is veranderd",
+    "no": "Mål-pH endret seg",
+    "pl": "Zmieniło się docelowe pH",
+    "ru": "Целевой pH изменился",
+    "sv": "Mål-pH ändrades"
+  },
+  "tokens": [
+    {
+      "name": "target_ph",
+      "title": {
+        "en": "Target pH",
+        "ar": "درجة الحموضة المستهدفة",
+        "da": "Mål-pH",
+        "de": "Soll-pH",
+        "es": "pH objetivo",
+        "fr": "pH cible",
+        "it": "pH obiettivo",
+        "ko": "목표 pH",
+        "nl": "Doel-pH",
+        "no": "Mål-pH",
+        "pl": "Docelowe pH",
+        "ru": "Целевой pH",
+        "sv": "Mål-pH"
+      },
+      "type": "number",
+      "example": 7.2
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=target_ph"
+    }
+  ]
+}

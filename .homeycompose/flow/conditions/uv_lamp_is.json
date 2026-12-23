@@ -1,0 +1,25 @@
+{
+  "id": "uv_lamp_is",
+  "title": {
+    "en": "The UV lamp is !{{on|off}}",
+    "ar": "مصباح الأشعة فوق البنفسجية !{{يعمل|لا يعمل}}",
+    "da": "UV-lampen er !{{tændt|slukket}}",
+    "de": "Die UV-Lampe ist !{{an|aus}}",
+    "es": "La lámpara UV está !{{encendida|apagada}}",
+    "fr": "La lampe UV est !{{allumée|éteinte}}",
+    "it": "La lampada UV è !{{accesa|spenta}}",
+    "ko": "UV 램프가 !{{켜져 있음|꺼져 있음}}",
+    "nl": "De UV-lamp is !{{aan|uit}}",
+    "no": "UV-lampen er !{{på|av}}",
+    "pl": "Lampa UV jest !{{włączona|wyłączona}}",
+    "ru": "УФ-лампа !{{включена|выключена}}",
+    "sv": "UV-lampan är !{{tänd|släckt}}"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=uv_lamp"
+    }
+  ]
+}

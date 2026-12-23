@@ -1,0 +1,21 @@
+{
+  "errors": {
+    "missing_credentials": "أدخل بريدك الإلكتروني وكلمة المرور.",
+    "login_failed": "رفض Poolstation تسجيل الدخول. تحقق من بريدك الإلكتروني وكلمة المرور.",
+    "cannot_connect": "تعذّر الوصول إلى Poolstation. حاول مرة أخرى لاحقًا.",
+    "missing_code": "أدخل رمز التحقق.",
+    "invalid_code": "لم يتم قبول رمز التحقق. حاول مرة أخرى.",
+    "session_expired": "انتهت جلسة تسجيل الدخول. ابدأ من جديد.",
+    "repair_required": "سجّل الدخول مجددًا عبر الإصلاح لإعادة الاتصال بـ Poolstation.",
+    "accessory_missing": "لم يعد المسبح يبلغ عن هذا الملحق.",
+    "set_failed": "لم يقبل Poolstation التغيير. حاول مرة أخرى.",
+    "not_ready": "لم يتم تحميل المسبح بعد. حاول مرة أخرى بعد دقيقة."
+  },
+  "notifications": {
+    "repair_required": "يحتاج **Poolstation** إلى تسجيل دخولك مجددًا. افتح جهاز Poolstation واختر الإصلاح."
+  },
+  "settings": {
+    "yes": "نعم",
+    "no": "لا"
+  }
+}

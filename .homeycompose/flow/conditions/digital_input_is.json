@@ -1,0 +1,59 @@
+{
+  "id": "digital_input_is",
+  "title": {
+    "en": "A digital input is !{{active|inactive}}",
+    "ar": "مدخل رقمي !{{نشط|غير نشط}}",
+    "da": "En digital indgang er !{{aktiv|inaktiv}}",
+    "de": "Ein digitaler Eingang ist !{{aktiv|inaktiv}}",
+    "es": "Una entrada digital está !{{activa|inactiva}}",
+    "fr": "Une entrée numérique est !{{active|inactive}}",
+    "it": "Un ingresso digitale è !{{attivo|inattivo}}",
+    "ko": "디지털 입력이 !{{활성|비활성}}",
+    "nl": "Een digitale ingang is !{{actief|inactief}}",
+    "no": "En digital inngang er !{{aktiv|inaktiv}}",
+    "pl": "Wejście cyfrowe jest !{{aktywne|nieaktywne}}",
+    "ru": "Цифровой вход !{{активен|неактивен}}",
+    "sv": "En digital ingång är !{{aktiv|inaktiv}}"
+  },
+  "titleFormatted": {
+    "en": "[[name]] is !{{active|inactive}}",
+    "ar": "[[name]] !{{نشط|غير نشط}}",
+    "da": "[[name]] er !{{aktiv|inaktiv}}",
+    "de": "[[name]] ist !{{aktiv|inaktiv}}",
+    "es": "[[name]] está !{{activa|inactiva}}",
+    "fr": "[[name]] est !{{active|inactive}}",
+    "it": "[[name]] è !{{attivo|inattivo}}",
+    "ko": "[[name]]: !{{활성|비활성}}",
+    "nl": "[[name]] is !{{actief|inactief}}",
+    "no": "[[name]] er !{{aktiv|inaktiv}}",
+    "pl": "[[name]] jest !{{aktywne|nieaktywne}}",
+    "ru": "[[name]] !{{активен|неактивен}}",
+    "sv": "[[name]] är !{{aktiv|inaktiv}}"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller"
+    },
+    {
+      "name": "name",
+      "title": {
+        "en": "Name",
+        "ar": "الاسم",
+        "da": "Navn",
+        "de": "Name",
+        "es": "Nombre",
+        "fr": "Nom",
+        "it": "Nome",
+        "ko": "이름",
+        "nl": "Naam",
+        "no": "Navn",
+        "pl": "Nazwa",
+        "ru": "Имя",
+        "sv": "Namn"
+      },
+      "type": "autocomplete"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "digital_input_true",
+  "title": {
+    "en": "A digital input became active",
+    "ar": "أصبح مدخل رقمي نشطًا",
+    "da": "En digital indgang blev aktiv",
+    "de": "Ein digitaler Eingang wurde aktiv",
+    "es": "Una entrada digital se activó",
+    "fr": "Une entrée numérique s'est activée",
+    "it": "Un ingresso digitale si è attivato",
+    "ko": "디지털 입력이 활성화되면",
+    "nl": "Een digitale ingang is actief geworden",
+    "no": "En digital inngang ble aktiv",
+    "pl": "Wejście cyfrowe stało się aktywne",
+    "ru": "Цифровой вход стал активным",
+    "sv": "En digital ingång blev aktiv"
+  },
+  "tokens": [
+    {
+      "name": "name",
+      "title": {
+        "en": "Name",
+        "ar": "الاسم",
+        "da": "Navn",
+        "de": "Name",
+        "es": "Nombre",
+        "fr": "Nom",
+        "it": "Nome",
+        "ko": "이름",
+        "nl": "Naam",
+        "no": "Navn",
+        "pl": "Nazwa",
+        "ru": "Имя",
+        "sv": "Namn"
+      },
+      "type": "string",
+      "example": "Cover"
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller"
+    }
+  ]
+}

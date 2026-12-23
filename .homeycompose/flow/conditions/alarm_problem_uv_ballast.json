@@ -1,0 +1,25 @@
+{
+  "id": "alarm_problem_uv_ballast",
+  "title": {
+    "en": "There !{{is|isn't}} a problem with the UV ballast",
+    "ar": "!{{توجد|لا توجد}} مشكلة في بالاست الأشعة فوق البنفسجية",
+    "da": "Der !{{er|er ikke}} et problem med UV-forkoblingen",
+    "de": "Es gibt !{{ein|kein}} Problem mit dem UV-Vorschaltgerät",
+    "es": "!{{Hay un problema|No hay ningún problema}} con el balasto UV",
+    "fr": "Il !{{y a un problème|n'y a pas de problème}} avec le ballast UV",
+    "it": "!{{C'è un|Non c'è nessun}} problema con il reattore UV",
+    "ko": "!{{UV 안정기에 이상이 있음|UV 안정기에 이상이 없음}}",
+    "nl": "Er is !{{een|geen}} probleem met het UV-voorschakelapparaat",
+    "no": "Det !{{er|er ikke}} et problem med UV-forkoblingen",
+    "pl": "!{{Występuje|Nie występuje}} problem z statecznikiem UV",
+    "ru": "!{{Есть проблема|Нет проблемы}} с балластом УФ-лампы",
+    "sv": "Det !{{är|är inte}} ett problem med UV-förkopplingsdonet"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=controller&capabilities=uv_lamp"
+    }
+  ]
+}
